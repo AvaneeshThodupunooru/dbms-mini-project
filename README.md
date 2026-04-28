@@ -48,7 +48,7 @@ Oracle Database (21c XE)
 # Project Structure
 
 ```text
-dbs-mini-proj-main/
+dbms-mini-proj-main/
 ├── DATABASE_DESIGN/
 │   ├── 01_schema_and_data.sql      # Full Oracle DB schema + seed data
 │   ├── erdiagram.png               # Entity-Relationship diagram
